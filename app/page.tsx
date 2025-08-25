@@ -91,10 +91,11 @@ const METRICS = [
   { key: "f1_macro", label: "F1 Macro" },
 ];
 
-function pct(n) {
+function pct(n: number | null | undefined): string {
   if (typeof n !== "number" || Number.isNaN(n)) return "–";
   return `${(n * 100).toFixed(1)}%`;
 }
+
 
 function delta(a, b) {
   if (a == null || b == null) return null;
